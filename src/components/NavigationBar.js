@@ -169,7 +169,7 @@ export default function Navbar() {
               );
             })}
 
-            {/* CTA */}
+            {/* CTA
             <Link
               to="/contact"
               style={{
@@ -185,7 +185,7 @@ export default function Navbar() {
               }}
             >
               Let's Talk ✦
-            </Link>
+            </Link> */}
           </div>
         )}
 

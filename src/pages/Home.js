@@ -1,10 +1,12 @@
 import { useNavigate } from "react-router-dom";
 import { FaCode, FaUserAstronaut, FaReact, FaJava, FaPython } from "react-icons/fa";
 import { GiSkills } from "react-icons/gi";
-import { SiJavascript, SiMysql, SiR } from "react-icons/si";
+import { SiJavascript, SiMysql, SiR, SiC, SiTypescript, SiCplusplus } from "react-icons/si";
 import Navigation from "../components/NavigationBar";
 import Footer from "../components/Footer";
 import "../assets/home.css";
+import { FaFlutter } from "react-icons/fa6";
+import { DiDart } from "react-icons/di";
 
 function Home() {
   const navigate = useNavigate();
@@ -32,11 +34,16 @@ function Home() {
 
   const skills = [
     <FaReact />,
+    <FaFlutter />,
     <SiJavascript />,
+    <SiTypescript />,
     <FaPython />,
     <FaJava />,
+    <SiC />,
+    <SiCplusplus />,
     <SiMysql />,
     <SiR />,
+    <DiDart/>,
   ];
 
   return (
@@ -63,7 +70,7 @@ function Home() {
             </h1>
 
             <p className="hero-description">
-              Rutgers student building software, websites, graphic designs, and data-driven projects that blend clean visuals with real functionality.
+              Rutgers student building mobile/android softwares, embedded software, websites, and data-driven projects that blend clean visuals with real functionality. I am currently interning at GE Appliances for Embedded Software Engineering! 
             </p>
 
             <div className="hero-stats">

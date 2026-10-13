@@ -58,7 +58,7 @@ function Footer() {
               LeetCode
             </a>
 
-            <Link to="/contact">Contact Me</Link>
+            {/* <Link to="/contact">Contact Me</Link> */}
           </div>
         </div>
 

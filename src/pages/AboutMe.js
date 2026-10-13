@@ -26,7 +26,7 @@ function AboutMe(){
                         <div className="about-card">
                             <h2 className="about-card-title">BIO</h2>
                             <p className="bio">
-                                Hi, my name is Preet Patel, I am currently a Junior at Rutgers University - New Brunswick, pursuing a degree in Computer Science. I am curently interning at GE Appliances for Software Engineering Internship.
+                                Hi, my name is Preet Patel, I am currently a Junior at Rutgers University - New Brunswick, pursuing a triple major in Computer Science, Data Science, and Statistics/Mathematics. I am currently interning at GE Appliances for Software Engineering Internship.
                             </p>
                         </div>
                         
@@ -38,7 +38,7 @@ function AboutMe(){
                                 <span className="skill">Calculus III, IV</span>
                                 <span className="skill">Linear Algebra</span>
                                 <span className="skill">Statistical Learning</span>
-                                <span className="skill">Discrete Mathematics</span>
+                                <span className="skill">Discrete Mathematics I & II</span>
                             </div>
                         </div>
                         
