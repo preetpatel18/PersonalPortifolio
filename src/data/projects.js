@@ -6,7 +6,7 @@ export const projects = [
     summary:
       "event-driven transaction-processing system built with apache kafka, spring data jpa, and h2 sql.",
     skills: ["java", "spring boot", "apache kafka", "sql", "rest apis"],
-    github: "https://github.com/preetpatel18",
+    github: "https://github.com/preetpatel18/Stock-Simulation",
   },
   {
     slug: "truthlens",
@@ -24,7 +24,7 @@ export const projects = [
     summary:
       "ai-powered medical education platform automating patient note grading with gemini ai on aws amplify.",
     skills: ["react", "javascript", "aws amplify", "gemini"],
-    github: "https://github.com/preetpatel18/Health-HackRU-Hackathon",
+    github: "https://github.com/preetpatel18/CureByte",
   },
   {
     slug: "degreeflow",
@@ -33,7 +33,7 @@ export const projects = [
     summary:
       "recursive python scraper and indexed mongodb pipeline powering 100+ academic pathways.",
     skills: ["python", "mongodb", "web scraping"],
-    github: "https://github.com/preetpatel18",
+    github: "https://github.com/coursehorsehackspu/USB_C_HackPSU/tree/main/USB_C_HackPSU-finals",
   },
   {
     slug: "stock-simulator",
