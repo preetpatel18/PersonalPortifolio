@@ -1,34 +1,57 @@
-import { BrowserRouter, Routes, Route } from "react-router-dom";
-import Home from "./pages/Home";
-import About from "./pages/AboutMe"
-// import Contact from "./pages/ContactMe"
-import Projects from "./pages/Projects"
-import Cert from "./pages/Certification";
-// import Studio from "./pages/CreativeStudio";
-// import Work from "./pages/work";
-import NoPage from "./pages/NoPages"
-// import BasicWinterPage from "./pages/BasicWinterPage";
-import "./App.css";
+import { useState } from "react";
+import { BrowserRouter, Route, Routes } from "react-router-dom";
+import Navbar from "./components/navigation/Navbar";
+import Footer from "./components/layout/Footer";
+import ResumeModal from "./components/interactive/ResumeModal";
+import HomePage from "./pages/HomePage";
+import "./styles/global.css";
+import "./styles/layout.css";
+import "./styles/pages.css";
 
+export default function App() {
+  const [resumeOpen, setResumeOpen] = useState(false);
+  const openResume = () => setResumeOpen(true);
 
-function App(){
-  return(
-    <div className="app-shell">
-      <BrowserRouter>
-        <Routes>
-          <Route index element = {<Home/>} />
-          <Route path="/home"  element = {<Home/>} />
-          <Route path="/about"  element = {<About/>} />
-          {/* <Route path="/contact"  element = {<Contact/>} /> */}
-          <Route path="/projects"  element = {<Projects/>} />
-          <Route path="/cert"  element = {<Cert/>} />
-          {/* <Route path="/studio"  element = {<Studio/>} /> */}
-          {/* <Route path="/work"  element = {<Work/>} /> */}
-          <Route path="*"  element = {<NoPage/>} />
-        </Routes>
-      </BrowserRouter>
-    </div>
-  )
+  return (
+    <BrowserRouter>
+      <Navbar onOpenResume={openResume} />
+
+      <Routes>
+        <Route
+          path="/experience"
+          element={
+            <HomePage
+              onOpenResume={openResume}
+              initialSection="experience"
+            />
+          }
+        />
+        <Route
+          path="/projects"
+          element={
+            <HomePage
+              onOpenResume={openResume}
+              initialSection="projects"
+            />
+          }
+        />
+        <Route
+          path="/about"
+          element={
+            <HomePage
+              onOpenResume={openResume}
+              initialSection="about"
+            />
+          }
+        />
+        <Route
+          path="*"
+          element={<HomePage onOpenResume={openResume} />}
+        />
+      </Routes>
+
+      <Footer onOpenResume={openResume} />
+      <ResumeModal open={resumeOpen} onClose={() => setResumeOpen(false)} />
+    </BrowserRouter>
+  );
 }
-
-export default App;
