@@ -100,7 +100,7 @@ export default function HomePage({
           <div className="container">
             <div className="hero-meta-bar">
               <span className="eyebrow">{profile.location}</span>
-              <span className="eyebrow">{profile.citizenship}</span>
+              <span className="eyebrow">i just love building stuff</span>
               <span className="eyebrow">rutgers &apos;28</span>
             </div>
 
