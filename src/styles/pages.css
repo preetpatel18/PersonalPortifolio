@@ -1,0 +1,322 @@
+/* Clean Doodle One-Page Styles */
+
+.page-shell {
+  padding-top: var(--nav-height);
+  flex: 1;
+}
+
+.section-pad {
+  padding-block: clamp(44px, 6.5vw, 76px);
+}
+
+.section-header-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: clamp(22px, 3vw, 32px);
+  flex-wrap: wrap;
+}
+
+.section-title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(2.1rem, 5vw, 3.4rem);
+  line-height: 0.96;
+  text-transform: lowercase;
+  letter-spacing: -0.025em;
+  margin: 4px 0 0;
+}
+
+/* ==================== HERO ==================== */
+.hero-section {
+  position: relative;
+  padding: clamp(20px, 3.5vw, 40px) 0 clamp(36px, 5vw, 56px);
+  overflow: hidden;
+}
+
+.hero-doodle-bg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.22;
+}
+
+.hero-meta-bar {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding-bottom: 14px;
+  border-bottom: 1.5px dashed var(--line);
+}
+
+.hero-centerpiece {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  padding: clamp(28px, 5vw, 52px) 0 12px;
+}
+
+.hero-name-lockup {
+  display: inline-flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: clamp(10px, 2vw, 20px);
+  margin: 0;
+}
+
+.hero-name-word {
+  position: relative;
+  display: inline-block;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(3.8rem, 12vw, 9.2rem);
+  line-height: 0.92;
+  letter-spacing: -0.03em;
+  text-transform: lowercase;
+  color: var(--ink);
+}
+
+.hero-name-word.is-boxed {
+  background-color: var(--block-bg);
+  color: var(--block-ink);
+  padding: 0.04em 0.18em 0.1em;
+  border-radius: 18px;
+  border: 2.5px solid var(--ink);
+  box-shadow: 5px 5px 0 var(--accent);
+}
+
+.hero-underline-doodle {
+  display: block;
+  width: min(260px, 55vw);
+  margin: 8px auto 0;
+  color: var(--accent);
+}
+
+.hero-subtitle {
+  margin: 16px auto 0;
+  max-width: 520px;
+  font-size: clamp(0.96rem, 1.4vw, 1.08rem);
+  color: var(--ink-muted);
+  font-weight: 500;
+  text-transform: lowercase;
+}
+
+/* Draggable Doodle Stickers */
+.hero-physics-stage {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 960px;
+  margin: clamp(24px, 4vw, 36px) auto 0;
+}
+
+.hero-cards-deck {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  width: 100%;
+}
+
+.hero-object-card {
+  position: relative;
+  background-color: var(--surface-elevated);
+  border: 2px solid var(--ink);
+  border-radius: var(--radius-md);
+  padding: 14px;
+  box-shadow: 4px 4px 0 var(--ink);
+  cursor: grab;
+  user-select: none;
+  touch-action: none;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 158px;
+  text-align: left;
+  transition: box-shadow 0.2s ease;
+}
+
+.hero-object-card:active {
+  cursor: grabbing;
+}
+
+.hero-object-card:hover {
+  box-shadow: 6px 6px 0 var(--accent);
+  background-color: var(--surface);
+}
+
+.hero-object-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.hero-object-index {
+  font-family: var(--font-doodle);
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--ink-muted);
+}
+
+.hero-object-visual {
+  margin: 8px 0;
+  height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.hero-object-title {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 700;
+  text-transform: lowercase;
+  line-height: 1.05;
+  margin: 0 0 3px;
+}
+
+.hero-object-sub {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--ink-muted);
+  margin: 0;
+  text-transform: lowercase;
+}
+
+@media (max-width: 820px) {
+  .hero-cards-deck {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+  .hero-object-card {
+    min-height: 144px;
+  }
+}
+
+/* ==================== DOODLE LISTS (EXPERIENCE & ABOUT) ==================== */
+.doodle-box {
+  background-color: var(--surface-elevated);
+  border: 2px solid var(--ink);
+  border-radius: var(--radius-lg);
+  box-shadow: 5px 5px 0 var(--ink);
+  overflow: hidden;
+}
+
+.doodle-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 18px clamp(16px, 3vw, 28px);
+  border-bottom: 1.5px dashed var(--line);
+  flex-wrap: wrap;
+}
+
+.doodle-row:last-child {
+  border-bottom: 0;
+}
+
+.doodle-row-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.35rem, 2.6vw, 1.75rem);
+  font-weight: 700;
+  text-transform: lowercase;
+  line-height: 1.05;
+}
+
+.doodle-row-sub {
+  font-size: 0.92rem;
+  color: var(--ink-muted);
+  text-transform: lowercase;
+  margin-top: 2px;
+}
+
+.doodle-row-meta {
+  text-align: right;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--ink-muted);
+  text-transform: lowercase;
+}
+
+@media (max-width: 600px) {
+  .doodle-row-meta {
+    text-align: left;
+  }
+}
+
+/* ==================== PROJECTS (ONLY TIMELINE, SKILLS, GITHUB LINK) ==================== */
+.projects-doodle-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+@media (max-width: 900px) {
+  .projects-doodle-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 580px) {
+  .projects-doodle-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.project-doodle-card {
+  background-color: var(--surface-elevated);
+  border: 2px solid var(--ink);
+  border-radius: var(--radius-md);
+  padding: 20px;
+  box-shadow: 4px 4px 0 var(--ink);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 16px;
+  transition: transform 0.16s var(--ease-expo), box-shadow 0.16s var(--ease-expo);
+}
+
+.project-doodle-card:hover {
+  transform: translate(-2px, -3px);
+  box-shadow: 6px 7px 0 var(--accent);
+  background-color: var(--surface);
+}
+
+.project-doodle-title {
+  font-family: var(--font-display);
+  font-size: 1.55rem;
+  font-weight: 700;
+  text-transform: lowercase;
+  line-height: 1.05;
+  margin: 6px 0 0;
+}
+
+/* ==================== SKILLS & EDUCATION ==================== */
+.skills-doodle-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 18px;
+}
+
+@media (max-width: 680px) {
+  .skills-doodle-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.skill-doodle-panel {
+  background-color: var(--surface-elevated);
+  border: 2px solid var(--ink);
+  border-radius: var(--radius-md);
+  padding: 18px;
+  box-shadow: 4px 4px 0 var(--ink);
+}
